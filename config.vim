@@ -372,7 +372,7 @@ let $PATH = $PATH . ':' . fnamemodify(expand('$MYVIMRC'), ':p:h') . '/bin'
 "=======================
 "nvim-colorizer.lua
 if exists('+termguicolors')
-    if has('nvim')
+    if has('nvim-0.4')
 lua << EOF
         require("colorizer").setup {
             css = {
