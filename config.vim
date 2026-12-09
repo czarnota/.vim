@@ -366,7 +366,7 @@ endif
 
 "Export variable so that application know they were run from vim
 let $VIM_INSIDE=1
-let $PATH = $PATH . ':' . stdpath('config') . '/bin'
+let $PATH = $PATH . ':' . fnamemodify(expand('$MYVIMRC'), ':p:h') . '/bin'
 
 "Neovim specific plugins
 "=======================
